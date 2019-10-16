@@ -1,73 +1,11 @@
 # Welcome to Diogo's LEIC Course Projects wiki!
-This page contains a reference to all the projects and deliveries I've made in each year, each semester. I hope it can help you.
+Throughout this wiki you will find all of the projects and deliveries I've made during the time I was in LEIC, I hope they are of help to you.
+
+* [1<sup>st</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/1st-Year)
+* [2<sup>nd</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/2nd-Year)
+* [3<sup>rd</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/3rd-Year)
 
 ***
 
-## 1<sup>st</sup> Year
-### &nbsp;&nbsp;1<sup>st</sup> Semester
-* Foundations of Programming
-    * 1<sup>st</sup> Project - CC Number Generator
-    * 2<sup>nd</sup> Project - Game 2048
-* Introduction to Computer Architecture
-    * Project - Game Tron
-* Introduction to Information Systems and Computer Engineering
-    * Delivery - MTP&IA Report
-    * Delivery - SI Report
-    * Delivery - RTG Report
-    * Delivery - ASOCOM Report
-    * Delivery - CGM Report
-    * Delivery - RPGT Report
-    * Delivery - Final Report
-### &nbsp;&nbsp;2<sup>nd</sup> Semester
-* Introducion to Algorithms and Data Structures
-    * 1<sup>st</sup> Project - Banks Management
-    * 2<sup>nd</sup> Project - Client Check Management
-* Logic for Programming
-    * Project - Game 8 Puzzle
-
-***
-
-## 2<sup>nd</sup> Year
-### &nbsp;&nbsp;1<sup>st</sup> Semester
-* Object-Oriented Programming
-    * Project - Text Editor
-* Operating Systems
-    * Project - Parallel Processes
-### &nbsp;&nbsp;2<sup>nd</sup> Semester
-* Analysis and Synthesis of Algorithms
-    * 1<sup>st</sup> Project - Tarjan Algorithm
-    * 2<sup>nd</sup> Project - Johnson Algorithm
-* Human-Computer Interaction
-    * Project - BarISTa
-
-***
-
-## 3<sup>rd</sup> Year
-### &nbsp;&nbsp;1<sup>st</sup> Semester
-* Artificial Intelligence
-    * 1<sup>st</sup> Project - Game Samegame
-    * 2<sup>nd</sup> Project - Machine Learning
-* Computer Graphics
-    * Project - Space Invaders
-* Computer Networks
-    * Project - Translation
-* Computer Organization
-    * 1<sup>st</sup> Delivery - Memory Hierarchy
-    * 2<sup>nd</sup> Delivery - System Modeling and Profiling
-    * 3<sup>rd</sup> Delivery - Instruction Level Parelelism
-* Data Bases
-    * Project - Instant Office
-### &nbsp;&nbsp;2<sup>nd</sup> Semester
-* Compilers
-    * Project - GR8
-* Computation and Society
-    * 2<sup>nd</sup> Delivery
-    * 3<sup>rd</sup> Delivery
-    * 4<sup>th</sup> Delivery
-    * 5<sup>th</sup> & 6<sup>th</sup> Deliveries
-* Distributed Systems
-    * Project - Binas
-* Software Engineering
-    * Project - Adventure Builder
-* Systems Analysis and Modeling
-    * Project - My Tourist Guide
+### Reminder
+Although I'm providing these projects and deliveries, you should not, in anyway, copy the code here provided. I tell you this not because I don't intend on helping you but because you might get in trouble if you do. IST has a very good copy detection algorithm that will probably catch you if you do try to copy.
