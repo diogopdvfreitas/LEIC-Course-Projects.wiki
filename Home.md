@@ -59,7 +59,15 @@ This page contains a reference to all the projects and deliveries I've made in e
     * Project - Instant Office
 ### &nbsp;&nbsp;2<sup>nd</sup> Semester
 * Compilers
+    * Project - GR8
 * Computation and Society
+    * 2<sup>nd</sup> Delivery
+    * 3<sup>rd</sup> Delivery
+    * 4<sup>th</sup> Delivery
+    * 5<sup>th</sup> & 6<sup>th</sup> Deliveries
 * Distributed Systems
+    * Project - Binas
 * Software Engineering
+    * Project - Adventure Builder
 * Systems Analysis and Modeling
+    * Project - My Tourist Guide
