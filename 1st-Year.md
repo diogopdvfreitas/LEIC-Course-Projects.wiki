@@ -1,11 +1,11 @@
 # 1<sup>st</sup> Year
 ## &nbsp;&nbsp;1<sup>st</sup> Semester
-* Foundations of Programming
+* [Foundations of Programming](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Foundations-of-Programming)
     * 1<sup>st</sup> Project - CC Number Generator
     * 2<sup>nd</sup> Project - Game 2048
-* Introduction to Computer Architecture
+* [Introduction to Computer Architecture](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introduction-to-Computer-Architecture)
     * Project - Game Tron
-* Introduction to Information Systems and Computer Engineering
+* [Introduction to Information Systems and Computer Engineering](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introduction-to-Information-Systems-and-Computer-Engineering)
     * Delivery - MTP&IA Report
     * Delivery - SI Report
     * Delivery - RTG Report
