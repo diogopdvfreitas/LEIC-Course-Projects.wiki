@@ -17,6 +17,6 @@ Your program must be invoked via the check_cc function which takes as an argumen
 2. You should write a program that takes as its argument a string corresponding to the abbreviation of a “banking and financial services” issuer and which generates a valid credit card number issued by that entity.
 The account number created by the issuing entity shall be randomly generated using the function function random (), located in the random library, which generates random numbers in the range [0; 1[. If for a given issuing network there are multiple IIN numbers or different values for credit card number size, your program should choose one at random. Your program must be invoked using the generate_num_cc function of a string argument corresponding to the abbreviation of a sending network.
 
-[**Statement**](../1st Year/1st Semester/Foundations of Programming/CC Number Generator/Statement.pdf) (In Portuguese)
+[**Statement**](../blob/master/1st Year/1st Semester/Foundations of Programming/CC Number Generator/Statement.pdf) (In Portuguese)
 
-[**Implementation**](../1st Year/1st Semester/Foundations of Programming/CC Number Generator/cc_number_generator.py)
+[**Implementation**](../blob/master/1st Year/1st Semester/Foundations of Programming/CC Number Generator/cc_number_generator.py)
