@@ -4,15 +4,16 @@
     * 1<sup>st</sup> Project - CC Number Generator &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/1st%20Year/1st%20Semester/Foundations%20of%20Programming/CC%20Number%20Generator)
     * 2<sup>nd</sup> Project - Game 2048 &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/1st%20Year/1st%20Semester/Foundations%20of%20Programming/2048)
 * [Introduction to Computer Architecture](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introduction-to-Computer-Architecture)
-    * Project - Game Tron
+    * Project - Game Tron &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/1st%20Year/1st%20Semester/Introduction%20to%20Computer%20Architecture)
 * [Introduction to Information Systems and Computer Engineering](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introduction-to-Information-Systems-and-Computer-Engineering)
-    * Delivery - MTP&IA Report
-    * Delivery - SI Report
-    * Delivery - RTG Report
-    * Delivery - ASOCOM Report
-    * Delivery - CGM Report
-    * Delivery - RPGT Report
-    * Delivery - Final Report
+    * Delivery - MTP&IA Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-MTP%26IA-81586.pdf)
+    * Delivery - SI Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-SI-81586.pdf)
+    * Delivery - RTG Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-RTG-G09.doc)
+    * Delivery - ASOCOM Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-ASOCOM-81586.pdf)
+    * Delivery - CGM Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-CGM-81586.pdf)
+    * Delivery - RPGT Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-RPGT-81586.pdf)
+    * Delivery - Final Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-RF-81586.pdf)
+    
 ## &nbsp;&nbsp;2<sup>nd</sup> Semester
 * Introducion to Algorithms and Data Structures
     * 1<sup>st</sup> Project - Banks Management
