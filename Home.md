@@ -5,6 +5,8 @@ Throughout this wiki you will find all of the projects and deliveries I've made 
 * [2<sup>nd</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/2nd-Year)
 * [3<sup>rd</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/3rd-Year)
 
+**NOTE:** This wiki is in construction.
+
 ***
 
 ### Reminder
