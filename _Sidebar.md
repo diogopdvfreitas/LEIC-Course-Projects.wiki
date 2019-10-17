@@ -5,6 +5,7 @@
     	* [Introduction to Computer Architecture](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introduction-to-Computer-Architecture)
     	* [Introduction to Information Systems and Computer Engineering](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introduction-to-Information-Systems-and-Computer-Engineering)
     * 2<sup>nd</sup> Semester
+        * [Introducion to Algorithms and Data Structures](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introducion-to-Algorithms-and-Data-Structures)
 * [2<sup>nd</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/2nd-Year)
     * 1<sup>st</sup> Semester
     * 2<sup>nd</sup> Semester

@@ -15,8 +15,8 @@
     * Delivery - Final Report &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/1st%20Year/1st%20Semester/ntroduction%20to%20Information%20Systems%20and%20Computer%20Engineering/2014IEI-AL-RF-81586.pdf)
     
 ## &nbsp;&nbsp;2<sup>nd</sup> Semester
-* Introducion to Algorithms and Data Structures
-    * 1<sup>st</sup> Project - Banks Management
-    * 2<sup>nd</sup> Project - Client Check Management
+* [Introducion to Algorithms and Data Structures](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Introducion-to-Algorithms-and-Data-Structures)
+    * 1<sup>st</sup> Project - Banks Management &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/1st%20Year/2nd%20Semester/Introducion%20to%20Algorithms%20and%20Data%20Structures/Banks%20Management)
+    * 2<sup>nd</sup> Project - Client Check Management &nbsp;&nbsp;[Link](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/1st%20Year/2nd%20Semester/Introducion%20to%20Algorithms%20and%20Data%20Structures/Client%20Check%20Management)
 * Logic for Programming
     * Project - Game 8 Puzzle
