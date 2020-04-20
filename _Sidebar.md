@@ -9,6 +9,8 @@
         * [Logic for Programming](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Logic-for-Programming)
 * [2<sup>nd</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/2nd-Year)
     * 1<sup>st</sup> Semester
+        * [Object-Oriented Programming](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Object-Oriented-Programming)
+        * [Operating Systems](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/Operating-Systems)
     * 2<sup>nd</sup> Semester
 * [3<sup>rd</sup> Year](https://github.com/diogopdvfreitas/LEIC-Course-Projects/wiki/3rd-Year)
     * 1<sup>st</sup> Semester
