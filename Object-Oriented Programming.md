@@ -1,22 +1,14 @@
-# Operating Systems
-[Course Information](https://fenix.tecnico.ulisboa.pt/disciplinas/SO4517/2015-2016/1-semestre)
+# Object-Oriented Programming
+[Course Information](https://fenix.tecnico.ulisboa.pt/disciplinas/PO6517/2015-2016/1-semestre)
 
 ***
 
-### Paralel Shell
+### Text Editor
 
-The goal of the project is to develop a shell, called *par-shell*, that allows for parallel execution and monitoring of programs in a multi-core machine. The project will be split into 5 deliveries which entail the following topics:
+The objective of this project is to create a Java application that allows to read and make changes to a text document. The application maintains the name of the document and where it should be saved in the file system. The application only edits one document at a time, although it can change between documents.
 
-1. Develop the base code for *par-shell* which allows the user to launch multiple parallel programs.
-2. Extend *par-shell* functionality to include performance monitoring of each child process.
-3. Extend *par-shell* functionality to include paralelism limitation.
-4. Extend *par-shell* functionality so that performance monitoring of the executed comands should be periodically written into a file.
-5. Extend *par-shell* functionality so that it can be accessed through remote terminals and redirects command outputs.
+Extensions or changes in functionality should be possible with minimal impact on the code already produced for the text editor. The aim is to increase the application's flexibility with respect to supporting new functions. In particular, the solution found to view the content of the document must be sufficiently flexible so that the content of a document can be viewed in another format (for example, XML) without this implying changes in the application's core code.
 
-| Delivery | Statement (In Portuguese) | Implementation |
-|----------|---------------------------|----------------|
-|1<sup>st</sup>|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%201/Statement.pdf) |[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%201/)|
-|2<sup>nd</sup>|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%202/Statement.pdf)|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%202/)|
-|3<sup>rd</sup>|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%203/Statement.pdf)|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%203/)|
-|4<sup>th</sup>|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%204/Statement.pdf)|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%204/)|
-|5<sup>th</sup>|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%205/Statement.pdf)|[**Link**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/tree/master/2nd%20Year/1st%20Semester/Operating%20Systems/Exercise%205/)|
+[**Statement**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/2nd%20Year/1st%20Semester/Object-Oriented%20Programming/Statement.pdf) (In Portuguese)
+
+[**Implementation**](https://github.com/diogopdvfreitas/LEIC-Course-Projects/blob/master/2nd%20Year/1st%20Semester/Object-Oriented%20Programming/)
